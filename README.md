@@ -15,3 +15,24 @@ Analyzing sales data using Power BI to understand sales performance, top product
 | 2 | Clean and prepare the data |
 | 3 | Build the Power BI dashboard |
 | 4 | Extract insights and recommendations |
+
+
+## Roles & Responsibilities
+| Member | Role | Responsibilities |
+|---|---|---|
+| Kareem Sayed | Data Analyst | Data cleaning, dashboard building in Power BI |
+| Abd al-Hamid | Data Analyst | Data analysis, insights and recommendations |
+
+## KPIs
+- Total Sales
+- Total Profit
+- Top-Selling Products
+- Sales by Time Period
+
+## Instructor
+Mahmoud Emad
+
+## Project Files
+- Power BI file: [projct kareem.pbix](./projct%20kareem.pbix)
+
+
