@@ -33,6 +33,6 @@ Analyzing sales data using Power BI to understand sales performance, top product
 Mahmoud Emad
 
 ## Project Files
-- Power BI file: [projct kareem.pbix](./projct%20kareem.pbix)
+- Power BI file: https://drive.google.com/drive/folders/19-QAUMCohUYtsO9u4pfNAmdqH6nU5kSF?usp=sharing
 
 
